@@ -1,0 +1,7 @@
+
+----- FINANCIAL SUMMARY -----
+User ID: 20
+Total Income: 110000.0
+Total Expense: 1500.0
+Available Balance: 108500.0
+--------------------------------
